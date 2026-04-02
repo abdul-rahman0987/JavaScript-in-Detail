@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2>Error Message</h2>
+        <p id="error-message"></p>
+
+        <script>
+            try{
+                add_alert("welcome")
+            }
+            catch(err){
+                document.getElementById("error-message").innerHTML= err.message;
+            }
+        </script>
+    </body>
+</html>
